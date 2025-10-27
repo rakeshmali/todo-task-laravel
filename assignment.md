@@ -3,7 +3,7 @@ Build a basic todo app
 
 Start by downloading and installing your favorite editor/IDE.
 
-Clone the repository at [https://gitlab.com/pijper-media/tadieu](https://gitlab.com/pijper-media/tadieu) and set it up according to instructions in the readme.
+Clone the repository and set it up according to instructions in the readme.
 
 The project contains some basic models, test data and an empty homepage.
 
